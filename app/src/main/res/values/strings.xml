@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+    <string name="hello_welcome_to_quiz_app">Hello, Welcome to Quiz App!</string>
+    <string name="time_left">Time: %1$d</string>
+    <string name="finished_score">Finished! Score: %1$d</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="save">Save</string>
+    <string name="default_player">Player</string>
+</resources>
